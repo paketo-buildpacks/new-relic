@@ -55,65 +55,81 @@ api = "0.7"
       uri = "https://newrelic.com/docs/java/java-agent-license"
 
   [[metadata.dependencies]]
-    checksum = "sha256:7e747da48ef87ef14b612a33487ec420008e1589a78a54d1e107c2e7590ad339"
-    cpe = "cpe:2.3:a:appdynamics:php-agent:12.11.0:*:*:*:*:*:*:*"
+    checksum = "sha256:af1a1dd69e944873c66dc24bc8d0b4db4d1d818d67f33d0f42f84bdc3ab9959a"
+    cpe = "cpe:2.3:a:newrelic:java-agent:9.6.0:*:*:*:*:*:*:*"
+    id = "new-relic-java"
+    name = "New Relic Java Agent"
+    purl = "pkg:generic/newrelic-java-agent@9.6.0"
+    sha256 = "af1a1dd69e944873c66dc24bc8d0b4db4d1d818d67f33d0f42f84bdc3ab9959a"
+    source = "https://repo1.maven.org/maven2/com/newrelic/agent/java/newrelic-agent/9.6.0/newrelic-agent-9.6.0-sources.jar"
+    source-checksum = "sha256:5660bf1b451b515b1c7b4620c71aa45017e79901b1b43bdcddf8241f26c6cbda"
+    stacks = ["*"]
+    uri = "https://repo1.maven.org/maven2/com/newrelic/agent/java/newrelic-agent/9.6.0/newrelic-agent-9.6.0.jar"
+    version = "9.6.0"
+
+    [[metadata.dependencies.licenses]]
+      uri = "https://newrelic.com/docs/java/java-agent-license"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:dca19d0a845b78dc9fc5e412c215d6534b0232428ab6e0eec05d9d82091e4f21"
+    cpe = "cpe:2.3:a:appdynamics:php-agent:12.13.0:*:*:*:*:*:*:*"
     id = "new-relic-php"
     name = "New Relic PHP Agent"
-    purl = "pkg:generic/newrelic-php-agent@12.11.0?arch=amd64"
-    sha256 = "7e747da48ef87ef14b612a33487ec420008e1589a78a54d1e107c2e7590ad339"
-    source = "https://github.com/newrelic/newrelic-php-agent/archive/refs/tags/v12.11.0.40.tar.gz"
-    source-checksum = "sha256:1d14f9b4e295d5d0dc3dd21f5d713359d1148dda72c0edb124f193ebe076fbc9"
+    purl = "pkg:generic/newrelic-php-agent@12.13.0?arch=amd64"
+    sha256 = "dca19d0a845b78dc9fc5e412c215d6534b0232428ab6e0eec05d9d82091e4f21"
+    source = "https://github.com/newrelic/newrelic-php-agent/archive/refs/tags/v12.13.0.43.tar.gz"
+    source-checksum = "sha256:d81b1fc4da458e18343df9f2a03f19d5725f60c0fb6dc37a8c1a9afab1233151"
     stacks = ["*"]
-    uri = "https://download.newrelic.com/php_agent/archive/12.11.0.40/newrelic-php5-12.11.0.40-linux.tar.gz"
-    version = "12.11.0"
+    uri = "https://download.newrelic.com/php_agent/archive/12.13.0.43/newrelic-php5-12.13.0.43-linux.tar.gz"
+    version = "12.13.0"
 
     [[metadata.dependencies.licenses]]
       uri = "https://docs.newrelic.com/docs/licenses/license-information"
 
   [[metadata.dependencies]]
-    checksum = "sha256:148e8773fc80ffd4bafb3aed99e0c84d72c7e101152cf10b7fccbed15f71ea80"
-    cpe = "cpe:2.3:a:appdynamics:php-agent:12.12.0:*:*:*:*:*:*:*"
+    checksum = "sha256:b3e5b194fe05450ca72221c962ee267b4193d8d5e133fd6b2eff515f7fa87564"
+    cpe = "cpe:2.3:a:appdynamics:php-agent:12.14.0:*:*:*:*:*:*:*"
     id = "new-relic-php"
     name = "New Relic PHP Agent"
-    purl = "pkg:generic/newrelic-php-agent@12.12.0?arch=amd64"
-    sha256 = "148e8773fc80ffd4bafb3aed99e0c84d72c7e101152cf10b7fccbed15f71ea80"
-    source = "https://github.com/newrelic/newrelic-php-agent/archive/refs/tags/v12.12.0.41.tar.gz"
-    source-checksum = "sha256:e50691f3a9598bc7e66836f91621b1b07203980ff82a7632a1470f88588e14d8"
+    purl = "pkg:generic/newrelic-php-agent@12.14.0?arch=amd64"
+    sha256 = "b3e5b194fe05450ca72221c962ee267b4193d8d5e133fd6b2eff515f7fa87564"
+    source = "https://github.com/newrelic/newrelic-php-agent/archive/refs/tags/v12.14.0.44.tar.gz"
+    source-checksum = "sha256:884d874b9e01c77658b9c1c6efe1dda66e209c8b6442d4dd86c21387c079fabd"
     stacks = ["*"]
-    uri = "https://download.newrelic.com/php_agent/archive/12.12.0.41/newrelic-php5-12.12.0.41-linux.tar.gz"
-    version = "12.12.0"
+    uri = "https://download.newrelic.com/php_agent/archive/12.14.0.44/newrelic-php5-12.14.0.44-linux.tar.gz"
+    version = "12.14.0"
 
     [[metadata.dependencies.licenses]]
       uri = "https://docs.newrelic.com/docs/licenses/license-information"
 
   [[metadata.dependencies]]
-    checksum = "sha256:0291c440a8d0b8d675678500575a62503914eddd7e7ec1fae7729cf268215783"
-    cpe = "cpe:2.3:a:appdynamics:dotnet-agent:10.55.0:*:*:*:*:*:*:*"
+    checksum = "sha256:c59db4ac6f1d9e8afe9744ccaa92b9a99f79358a1890469565ab74513beb9571"
+    cpe = "cpe:2.3:a:appdynamics:dotnet-agent:10.57.0:*:*:*:*:*:*:*"
     id = "new-relic-dotnet"
     name = "New Relic Dotnet Agent"
-    purl = "pkg:generic/newrelic-dotnet-agent@10.55.0?arch=amd64"
-    sha256 = "0291c440a8d0b8d675678500575a62503914eddd7e7ec1fae7729cf268215783"
-    source = "https://github.com/newrelic/newrelic-dotnet-agent/archive/refs/tags/v10.55.0.tar.gz"
-    source-checksum = "sha256:bd60a13cbdc263a16528584e4c3feacf02592697685806fc842d90fa9fefeb4e"
+    purl = "pkg:generic/newrelic-dotnet-agent@10.57.0?arch=amd64"
+    sha256 = "c59db4ac6f1d9e8afe9744ccaa92b9a99f79358a1890469565ab74513beb9571"
+    source = "https://github.com/newrelic/newrelic-dotnet-agent/archive/refs/tags/v10.57.0.tar.gz"
+    source-checksum = "sha256:e73c5faf19b9333099415c94d56ffdd75a576e11d5ef20b474ef0b61bb33699d"
     stacks = ["*"]
-    uri = "https://download.newrelic.com/dot_net_agent/previous_releases/10.55.0/newrelic-dotnet-agent_10.55.0_amd64.tar.gz"
-    version = "10.55.0"
+    uri = "https://download.newrelic.com/dot_net_agent/previous_releases/10.57.0/newrelic-dotnet-agent_10.57.0_amd64.tar.gz"
+    version = "10.57.0"
 
     [[metadata.dependencies.licenses]]
       uri = "https://docs.newrelic.com/docs/licenses/license-information"
 
   [[metadata.dependencies]]
-    checksum = "sha256:f2d6e55d62e94c9a92a8cf2c1ac7864df7ae70f198ce8591bf869c140a4148d6"
-    cpe = "cpe:2.3:a:appdynamics:dotnet-agent:10.56.0:*:*:*:*:*:*:*"
+    checksum = "sha256:1a55362d8d430728215854a85e7483dce02c7aa43a968a5b8d741cbea55ade8d"
+    cpe = "cpe:2.3:a:appdynamics:dotnet-agent:10.58.0:*:*:*:*:*:*:*"
     id = "new-relic-dotnet"
     name = "New Relic Dotnet Agent"
-    purl = "pkg:generic/newrelic-dotnet-agent@10.56.0?arch=amd64"
-    sha256 = "f2d6e55d62e94c9a92a8cf2c1ac7864df7ae70f198ce8591bf869c140a4148d6"
-    source = "https://github.com/newrelic/newrelic-dotnet-agent/archive/refs/tags/v10.56.0.tar.gz"
-    source-checksum = "sha256:94bd0f2ef37886195a5596d2b48d4f1acf40e1586cf7113c5f02c949fc62e146"
+    purl = "pkg:generic/newrelic-dotnet-agent@10.58.0?arch=amd64"
+    sha256 = "1a55362d8d430728215854a85e7483dce02c7aa43a968a5b8d741cbea55ade8d"
+    source = "https://github.com/newrelic/newrelic-dotnet-agent/archive/refs/tags/v10.58.0.tar.gz"
+    source-checksum = "sha256:b3458f67cb400bc6ca5446f77e5950fab312acc62e0ebfc52123bc9e4dc7e15a"
     stacks = ["*"]
-    uri = "https://download.newrelic.com/dot_net_agent/previous_releases/10.56.0/newrelic-dotnet-agent_10.56.0_amd64.tar.gz"
-    version = "10.56.0"
+    uri = "https://download.newrelic.com/dot_net_agent/previous_releases/10.58.0/newrelic-dotnet-agent_10.58.0_amd64.tar.gz"
+    version = "10.58.0"
 
     [[metadata.dependencies.licenses]]
       uri = "https://docs.newrelic.com/docs/licenses/license-information"
