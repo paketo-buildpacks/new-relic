@@ -71,22 +71,6 @@ api = "0.7"
       uri = "https://newrelic.com/docs/java/java-agent-license"
 
   [[metadata.dependencies]]
-    checksum = "sha256:dca19d0a845b78dc9fc5e412c215d6534b0232428ab6e0eec05d9d82091e4f21"
-    cpe = "cpe:2.3:a:appdynamics:php-agent:12.13.0:*:*:*:*:*:*:*"
-    id = "new-relic-php"
-    name = "New Relic PHP Agent"
-    purl = "pkg:generic/newrelic-php-agent@12.13.0?arch=amd64"
-    sha256 = "dca19d0a845b78dc9fc5e412c215d6534b0232428ab6e0eec05d9d82091e4f21"
-    source = "https://github.com/newrelic/newrelic-php-agent/archive/refs/tags/v12.13.0.43.tar.gz"
-    source-checksum = "sha256:d81b1fc4da458e18343df9f2a03f19d5725f60c0fb6dc37a8c1a9afab1233151"
-    stacks = ["*"]
-    uri = "https://download.newrelic.com/php_agent/archive/12.13.0.43/newrelic-php5-12.13.0.43-linux.tar.gz"
-    version = "12.13.0"
-
-    [[metadata.dependencies.licenses]]
-      uri = "https://docs.newrelic.com/docs/licenses/license-information"
-
-  [[metadata.dependencies]]
     checksum = "sha256:b3e5b194fe05450ca72221c962ee267b4193d8d5e133fd6b2eff515f7fa87564"
     cpe = "cpe:2.3:a:appdynamics:php-agent:12.14.0:*:*:*:*:*:*:*"
     id = "new-relic-php"
@@ -98,6 +82,22 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://download.newrelic.com/php_agent/archive/12.14.0.44/newrelic-php5-12.14.0.44-linux.tar.gz"
     version = "12.14.0"
+
+    [[metadata.dependencies.licenses]]
+      uri = "https://docs.newrelic.com/docs/licenses/license-information"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:29fc99ca6d62b041947b1da93c868a84702a5c11adf662ff6f82eaf3df641226"
+    cpe = "cpe:2.3:a:appdynamics:php-agent:12.15.0:*:*:*:*:*:*:*"
+    id = "new-relic-php"
+    name = "New Relic PHP Agent"
+    purl = "pkg:generic/newrelic-php-agent@12.15.0?arch=amd64"
+    sha256 = "29fc99ca6d62b041947b1da93c868a84702a5c11adf662ff6f82eaf3df641226"
+    source = "https://github.com/newrelic/newrelic-php-agent/archive/refs/tags/v12.15.0.45.tar.gz"
+    source-checksum = "sha256:f1ff9273fc3fe128d0898cf5789f40abdb43e8faa5e657f88ee4e68e51069318"
+    stacks = ["*"]
+    uri = "https://download.newrelic.com/php_agent/archive/12.15.0.45/newrelic-php5-12.15.0.45-linux.tar.gz"
+    version = "12.15.0"
 
     [[metadata.dependencies.licenses]]
       uri = "https://docs.newrelic.com/docs/licenses/license-information"
