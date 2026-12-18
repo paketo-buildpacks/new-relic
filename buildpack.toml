@@ -103,22 +103,6 @@ api = "0.7"
       uri = "https://docs.newrelic.com/docs/licenses/license-information"
 
   [[metadata.dependencies]]
-    checksum = "sha256:1a55362d8d430728215854a85e7483dce02c7aa43a968a5b8d741cbea55ade8d"
-    cpe = "cpe:2.3:a:appdynamics:dotnet-agent:10.58.0:*:*:*:*:*:*:*"
-    id = "new-relic-dotnet"
-    name = "New Relic Dotnet Agent"
-    purl = "pkg:generic/newrelic-dotnet-agent@10.58.0?arch=amd64"
-    sha256 = "1a55362d8d430728215854a85e7483dce02c7aa43a968a5b8d741cbea55ade8d"
-    source = "https://github.com/newrelic/newrelic-dotnet-agent/archive/refs/tags/v10.58.0.tar.gz"
-    source-checksum = "sha256:b3458f67cb400bc6ca5446f77e5950fab312acc62e0ebfc52123bc9e4dc7e15a"
-    stacks = ["*"]
-    uri = "https://download.newrelic.com/dot_net_agent/previous_releases/10.58.0/newrelic-dotnet-agent_10.58.0_amd64.tar.gz"
-    version = "10.58.0"
-
-    [[metadata.dependencies.licenses]]
-      uri = "https://docs.newrelic.com/docs/licenses/license-information"
-
-  [[metadata.dependencies]]
     checksum = "sha256:61c6586cbcfeef5c0cebe79bf5205ecb71ae94417e2e87b547b5da3e2e9ec97c"
     cpe = "cpe:2.3:a:appdynamics:dotnet-agent:10.59.0:*:*:*:*:*:*:*"
     id = "new-relic-dotnet"
@@ -130,6 +114,22 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://download.newrelic.com/dot_net_agent/previous_releases/10.59.0/newrelic-dotnet-agent_10.59.0_amd64.tar.gz"
     version = "10.59.0"
+
+    [[metadata.dependencies.licenses]]
+      uri = "https://docs.newrelic.com/docs/licenses/license-information"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:682bf12dd6fd37f35ef8073b445f404646ffd3a60ad5023d47b13b80ea035c0a"
+    cpe = "cpe:2.3:a:appdynamics:dotnet-agent:10.59.1:*:*:*:*:*:*:*"
+    id = "new-relic-dotnet"
+    name = "New Relic Dotnet Agent"
+    purl = "pkg:generic/newrelic-dotnet-agent@10.59.1?arch=amd64"
+    sha256 = "682bf12dd6fd37f35ef8073b445f404646ffd3a60ad5023d47b13b80ea035c0a"
+    source = "https://github.com/newrelic/newrelic-dotnet-agent/archive/refs/tags/v10.59.1.tar.gz"
+    source-checksum = "sha256:670d98bfa040ae5aec076e531f2558d55dfaf459a1b88203a6a0a56ff54785e8"
+    stacks = ["*"]
+    uri = "https://download.newrelic.com/dot_net_agent/previous_releases/10.59.1/newrelic-dotnet-agent_10.59.1_amd64.tar.gz"
+    version = "10.59.1"
 
     [[metadata.dependencies.licenses]]
       uri = "https://docs.newrelic.com/docs/licenses/license-information"
